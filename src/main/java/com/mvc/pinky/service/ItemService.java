@@ -17,4 +17,8 @@ public class ItemService {
     public List<Item> getAllItems() {
         return itemRepo.findAll();
     }
+
+    public Item getItemById(int id) {
+       return itemRepo.findById(id).orElse(null);
+    }
 }
